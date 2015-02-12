@@ -1,1 +1,3 @@
-Welcome to the bladed wiki!
+#Bladed
+
+`Bladed` is a `laravel-commode` package, that makes blade easy to extend
