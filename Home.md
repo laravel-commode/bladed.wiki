@@ -1,3 +1,3 @@
 #Bladed
 
-`Bladed` is a `laravel-commode` package, that makes blade easy to extend
+`laravel-commode/bladed` is an extension package for laravel's `Blade` templating system.
