@@ -1,7 +1,8 @@
 #Creating simple command example
 
 Let's take a look at simple example how it works and say that we need a view extension, that would handle security and security-user functions from view. So we need to have access to laravel's `Illuminate\Auth\Guard` and account model, defined in `auth.php` config file. Since our command will  delegates calls to account model we will use `LaravelCommode\Bladed\Commands\ADelegateBladedCommand`. Here's our class:
-    ```php
+```php
+
     <?php
         namespace MyApplication\BladedCommands\Security;
 
@@ -42,7 +43,7 @@ Let's take a look at simple example how it works and say that we need a view ext
                 return $this->authGuard->user();
             } 
         }
-    ```
+```
 Now let's create a service provider that would handle all our command registrations
 
 
