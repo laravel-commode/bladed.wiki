@@ -38,35 +38,35 @@ Conditions are base upon command provider's method execution results or properti
 ####<a name="loops">Loops</a>
 
 Simple alternative for native @foreach and @for loops
-
-    @in($collection||$value)            @foreach($collection as $value)
-        {{$value}}                          {{$value}}
-    @in>                                @endforeach
+```php
+@in($collection||$value)            @foreach($collection as $value)
+    {{$value}}                          {{$value}}
+@in>                                @endforeach
     
-    @in($collection||$key||$value)      @foreach($collection as $key => $value)
-        {{$key}} equals {{$value}}          {[$key}} equals {{$value}}
-    @in>                                @endforeach
-    
-    @up($collection||$value)            @for($key = 0; $key < count($collection); $key++)
-        {{$value}}                          <?php $value = $collection[$key]; ?>
-    @up>                                    {{$value}}
-                                        @endfor
+@in($collection||$key||$value)      @foreach($collection as $key => $value)
+    {{$key}} equals {{$value}}          {[$key}} equals {{$value}}
+@in>                                @endforeach
+  
+@up($collection||$value)            @for($key = 0; $key < count($collection); $key++)
+    {{$value}}                          <?php $value = $collection[$key]; ?>
+@up>                                    {{$value}}
+                                    @endfor
                                         
-    @up($collection||$key||$value)      @for($key = 0; $key < count($collection); $key++)
-        {{$key}} equals {{$value}}          <?php $value = $collection[$key]; ?>
-    @up>                                    {{$key}} equals {{$value}} 
-                                        @endfor
+@up($collection||$key||$value)      @for($key = 0; $key < count($collection); $key++)
+    {{$key}} equals {{$value}}          <?php $value = $collection[$key]; ?>
+@up>                                    {{$key}} equals {{$value}} 
+                                    @endfor
     
-    @down($collection||$value)          @for($key = count($collection) - 1; $key == 0; $key--)
-        {{$value}}                          <?php $value = $collection[$key]; ?>
-    @down>                                  {{$value}} 
-                                        @endfor
+@down($collection||$value)          @for($key = count($collection) - 1; $key == 0; $key--)
+    {{$value}}                          <?php $value = $collection[$key]; ?>
+@down>                                  {{$value}} 
+                                    @endfor
     
-    @down($collection||$key||$value)    @for($key = count($collection) - 1; $key == 0; $key--)
-        {{$key}} equals {{$value}}        <?php $value = $collection[$key]; ?>
-    @down>                                {{$key}} equals {{$value}} 
-                                        @endfor
-    
+@down($collection||$key||$value)    @for($key = count($collection) - 1; $key == 0; $key--)
+    {{$key}} equals {{$value}}        <?php $value = $collection[$key]; ?>
+@down>                                {{$key}} equals {{$value}} 
+                                    @endfor
+```
 
 ####<a name="template">Template</a>
 
